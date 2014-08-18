@@ -23,12 +23,12 @@
 
     <li><b>How does this course compare/contrast with the Coursera MOOC Specialization on <A HREF="https://www.coursera.org/specialization/mobilecloudcomputing/2">Mobile Cloud Computing with Android</a>?</b>
 
-         <p>The material in this course is focuses on teaching mobile software
+         <p>The material in both courses focuses on teaching mobile software
         development at both a conceptual level (e.g., an understanding
         of software patterns, object-oriented design, and frameworks)
-        and a practical level (e.g., experience programming Android
+        and a practical level (e.g., gain experience programming Android
         applications using Java and Eclipse). Students in
-        this course are expected to be (1) familiar with Java 
+        both courses are also expected to be (1) familiar with Java 
         and (2) capable of learning new material (such as Eclipse and the Git source code control tools) without significant hand-holding by the teachers and course staff. The lecture
         material in CS 282 is based on the material in the Coursera MOOC (see <a
         href="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4tbiFYip6tDNIEBRUDyPQK">YouTube
