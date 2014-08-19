@@ -55,4 +55,15 @@
         </ul><p>
            </li>
 
+  <li> <b>Can students take this course if they have little/no prior
+      experience programming Java in Eclipse?</b>
+
+      <p>Our course assumes that students are comfortable programming
+        in Java. If you don't have any Java programming background you
+        might consider taking the course <a
+        href="https://www.udemy.com/java-tutorial/">Java for Complete
+        Beginners</a>. 
+      </p>
+    </li>
+
 </ol> 
