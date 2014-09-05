@@ -68,7 +68,7 @@
 
 <li> <b>What happens if we don't submit our code for peer evaluation by the deadline?</b>
 
-      <p>If you don't submit your code for peer evaluation by the deadline you will receive a 20% deduction on your final score. 
+      <p>Not having your code available for peer evaluation adds extra work for the course staff. Therefore, if you don't submit your code for peer evaluation by the deadline you will receive a 20% deduction on your final score for the assignment.
       </p>
     </li>
 </ol> 
