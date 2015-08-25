@@ -71,4 +71,43 @@
       <p>Not having your code available for peer evaluation adds extra work for the course staff. Therefore, if you don't submit your code for peer evaluation by the deadline you will receive a 20% deduction on your final score for the assignment.
       </p>
     </li>
+
+<li> <b>How does the graduate material differ from the undergraduate material?</b>
+
+      <p>Students taking this course for graduate credit have additional work on each assignment, quiz, and final exam.  This additional work will be clearly indicated.
+      </p>
+    </li>
+
+<li> <b>Who is eligible to enroll in this class and access the material?</b>
+
+      <p>Anyone is welcome to view the <A HREF="https://github.com/douglascraigschmidt/CS282/tree/master/assignments">programming assignments</a>.  However, only Vanderbilt students can enroll in this class and access the other material at the course website.  Much of this material is available in our <A HREF="https://www.coursera.org/specialization/mobilecloudcomputing2/36">Mobile Cloud Computing with Android</a> Coursera Specialization and in my <A HREF="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons">LiveLessons</a> tutorial videos.
+      </p>
+    </li>
+
+<li> <b>When will the screencasts of the class lectures be available?</b>
+
+      <p>The screencasts will typically be posted soon after each class lecture is given, starting on Wednesday August 26th 2015 and continuing until the end of the semester in December 2015.  There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day.  In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
+      </p>
+    </li>
+
+<li> <b>What information (if any) is needed at the top of the programming assignment submissions?</b>
+
+      <p> It is not necessary to include comments at the top of your source code files with your name, email, honor code statement, assignment name, date, etc. since
+<ul>
+<li>We're using GitLab, so the course staff know whose code we're reviewing
+<li>We want to enable "anonymous" peer reviewing, so don't put information indicating authorship in your programs
+<LI>The Vanderbilt <A HREF="http://www.vanderbilt.edu/student_handbook/the-honor-system/">Honor Code</A> applies to everything we do in CS 282, as per discussions in the first class.
+</ul>  </p>
+    </li><p>
+<li> <b>How should student GitLab accounts be created and structured?</b>
+
+      <p>Each student should create a single GitLab account and submit the ID to the Google Survey sent via email.  The GitLab repository should be structured like the assignment folder <A HREF="https://github.com/douglascraigschmidt/CS251/tree/master/assignments/">here</a>, i.e., there should be a separate directory for each assignment.  Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
+      </p>
+    </li>
+
+<li> <b>What is the process for initial submissions and resubmissions of programming assignments?</b>
+
+      <p>Please see the instructions <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/assignments.html">here</a>.
+      </p>
+    </li>
 </ol> 
