@@ -86,7 +86,7 @@
 
 <li> <b>When will the screencasts of the class lectures be available?</b>
 
-      <p>The screencasts will typically be posted soon after each class lecture is given, starting on Wednesday August 26th 2015 and continuing until the end of the semester in December 2015.  There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day.  In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
+      <p>The screencasts will typically be posted by the morning after the class lecture is given, starting on Wednesday August 26th 2015 and continuing until the end of the semester in December 2015.  There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day.  In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
       </p>
     </li>
 
