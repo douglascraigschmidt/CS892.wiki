@@ -4,7 +4,8 @@ All the assignments and example source code provided at
 
 is designed for use with Java 8 and Android Studio. 
 
-Android Studio may be downloaded from [here](https://developer.android.com/studio/index.html).  You'll need to install the Android 7.0 Nougat version (API level 24).
+Android Studio may be downloaded from [here](https://developer.android.com/studio/index.html).  You'll need to install the Android 7.0 Nougat version (API level 24) and the Java 8 SDK (which can be downloaded from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)).  You can browse all the Java 8 source code <A HREF="http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java">here</a> and you
+can browse all the Android source code online <A HREF="https://android.googlesource.com">here</a>.
 
 You will be required to make a Gitlab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account, ensure that you are logged in, and you will find a screen that looks like this:
 
