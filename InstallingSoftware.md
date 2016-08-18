@@ -1,0 +1,35 @@
+All the assignment and example source code provided at  
+
+[https://github.com/douglascraigschmidt/CS282](https://github.com/douglascraigschmidt/CS282)  
+
+is designed for use with Java 8 and Android Studio. 
+
+Android Studio may be downloaded from [here](https://developer.android.com/studio/index.html).  You'll need to install the Android 7.0 Nougat version (API level 24).
+
+You will be required to make a Gitlab account.  You may do so [here](https://gitlab.com/users/sign_in)(See 'New User' if you do not have an account).  Once you have created your account, ensure that you are logged in, andyou will find a screen that looks like this:
+
+![Homepage](http://i.imgur.com/zSqfIdS.png)
+
+Click the 'New Project' button to create your own repository for your coursework.  Please look carefully at everything that is circled in a red rectangle. 
+
+![New Repository](http://i.imgur.com/xPQQkN7.png)
+
+Once that is complete, you should be taken to your repository.  Click on the 'Settings' butt on the right hand side:
+
+![Click on Settings](http://i.imgur.com/7cOs0vP.png)
+
+On the first Settings page, please make sure that 'Private' is selected.  (**VERY IMPORTANT**: Failure to do so will have consequences)
+
+![Save changes!](http://i.imgur.com/fRJ0Lyt.png)
+
+Don't forget to scroll down and save your changes if you made any:
+
+![Save changes!](http://i.imgur.com/c9CTHx2.png)
+
+Then go to the "Groups" section on the left-hand navigation bar (circled above!):
+
+![Add permissions](http://i.imgur.com/MyTn9Se.png)
+
+Here, you will need to give the TAs access to your repository.  Do that by adding the 'cs-282-fall-2016' group with 'Master' permissions:
+
+![cs-282-fall-2016](http://i.imgur.com/2PMXL1z.png)
