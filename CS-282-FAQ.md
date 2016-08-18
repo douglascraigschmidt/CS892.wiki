@@ -93,4 +93,9 @@
       <p>Please see the instructions <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/assignments.html">here</a>.
       </p>
     </li>
+
+<li> <b>Where is the source code described in this course?</b>
+
+We've created a GitHub repository for the CS 282 assignments and examples, which you can access <A HREF="https://github.com/douglascraigschmidt/CS282">here</a>. You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code <A HREF="http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java">here</a> and you
+can browse all the Android source code online <A HREF="https://android.googlesource.com">here</a>.
 </ol> 
