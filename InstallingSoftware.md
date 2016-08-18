@@ -1,4 +1,4 @@
-All the assignment and example source code provided at  
+All the assignments and example source code provided at  
 
 [https://github.com/douglascraigschmidt/CS282](https://github.com/douglascraigschmidt/CS282)  
 
