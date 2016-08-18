@@ -6,7 +6,7 @@ is designed for use with Java 8 and Android Studio.
 
 Android Studio may be downloaded from [here](https://developer.android.com/studio/index.html).  You'll need to install the Android 7.0 Nougat version (API level 24).
 
-You will be required to make a Gitlab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account, ensure that you are logged in, andyou will find a screen that looks like this:
+You will be required to make a Gitlab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account, ensure that you are logged in, and you will find a screen that looks like this:
 
 ![Homepage](http://i.imgur.com/zSqfIdS.png)
 
