@@ -4,7 +4,7 @@
       <P>Upon completing this course, students should be able to:
         <ul>
           <li><p>Recognize the inherent and accidental
-    e        complexities involved with developing concurrent software that
+           complexities involved with developing concurrent software that
             communicates securely between processes and
             threads.</p></li>
           <li><p>Understand how pattern-oriented software
@@ -21,8 +21,6 @@
             systems.</p></li>
         </ul></P>
     </li>
-
-    <
 
     <li><b>What are your assumptions about--and expectations
         for--students taking CS 282?</b>
@@ -51,7 +49,7 @@
 
 <li> <b>What happens if we don't submit our code for instructor review by the deadline?</b>
 
-      <p>Not having your code available for instructor review adds extra work for the course staff. Therefore, if you don't submit your code by the deadline you will receive a 20% deduction on your final score for the assignment.
+      <p>Not having your code available for instructor review adds extra work for the course staff. Therefore, if you don't submit your code by the deadline you will receive 0 for the assignment.
       </p>
     </li>
 
