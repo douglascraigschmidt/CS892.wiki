@@ -6,11 +6,12 @@
 
 # Tuesday
 
+* 12:30 to 2:30: Doug
 * 4pm to 6pm: Rounak
 
 # Wednesday
 
-* 10am to noon: Doug
+* noon to 2pm: Vikas
 * 4pm to 6pm: Rounak
 
 # Thursday
@@ -19,4 +20,4 @@
 
 # Friday
 
-* 
+* noon to 2pm: Vikas
