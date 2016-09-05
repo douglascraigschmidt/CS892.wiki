@@ -2,7 +2,7 @@
 
 # Monday
 
-* 10am to noon: Doug
+* 11am to 1pm: Doug
 
 # Tuesday
 
