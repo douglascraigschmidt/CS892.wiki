@@ -2,4 +2,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1](https://github.com/douglascraigschmidt/CS282/tree/master/assignments/assignment1)
 * Initial submission: Wednesday, September 7th at 11:59pm central time
-* Revised submission: TBA
+* Revised submission: Friday, September 16th at 11:59pm central time
