@@ -6,7 +6,7 @@
 
 # Tuesday
 
-* 12:30 to 2:30: Doug
+* 1:00 to 3:00: Doug
 * 4pm to 6pm: Rounak
 
 # Wednesday
