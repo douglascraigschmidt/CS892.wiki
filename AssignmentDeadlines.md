@@ -11,3 +11,7 @@ The following are the various due dates for the programming assignments in this 
 [Assignment 3](https://github.com/douglascraigschmidt/CS282/tree/master/assignments/assignment3)
 * Initial submission: Monday, October 24th at 11:59pm central time
 * Revised submission: Monday, October 31st at 11:59pm central time
+
+[Assignment 4](https://github.com/douglascraigschmidt/CS282/tree/master/assignments/assignment4)
+* Initial submission: Wednesday, November 16th at 11:59pm central time
+* Revised submission: TBD
