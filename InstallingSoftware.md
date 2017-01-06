@@ -11,7 +11,7 @@ You will be required to make a Gitlab account.  You may do so [here](https://git
 
 ![Homepage](http://i.imgur.com/zSqfIdS.png)
 
-Click the 'New Project' button to create your own repository for your coursework.  Please look carefully at everything that is circled in a red rectangle (make sure to replace the cs251 course with https://github.com/douglascraigschmidt/CS892. 
+Click the 'New Project' button to create your own repository for your coursework.  Please look carefully at everything that is circled in a red rectangle, making sure to replace the cs251 course info with cs892 (e.g., git@github.com:douglascraigschmidt/CS251.git with git@github.com:douglascraigschmidt/CS892.git, etc.). 
 
 ![New Repository](http://i.imgur.com/xPQQkN7.png)
 
