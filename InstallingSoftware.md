@@ -29,8 +29,8 @@ Don't forget to scroll down and save your changes if you made any:
 
 You will need to give the TAs access to your repository.  Do that by adding 'Master' permissions:
 
-douglascraigschmidt
-rounaksalim95
-vikas-s-pydah
-erichrubio
+douglascraigschmidt<br>
+rounaksalim95<br>
+vikas-s-pydah<br>
+erichrubio<br>
 jstahl
