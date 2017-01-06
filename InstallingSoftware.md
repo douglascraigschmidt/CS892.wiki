@@ -27,10 +27,10 @@ Don't forget to scroll down and save your changes if you made any:
 
 ![Save changes!](http://i.imgur.com/c9CTHx2.png)
 
-Then go to the "Groups" section on the left-hand navigation bar (circled above!):
+You will need to give the TAs access to your repository.  Do that by adding 'Master' permissions:
 
-![Add permissions](http://i.imgur.com/MyTn9Se.png)
-
-Here, you will need to give the TAs access to your repository.  Do that by adding the 'cs-282-fall-2016' group with 'Master' permissions:
-
-![cs-282-fall-2016](http://i.imgur.com/2PMXL1z.png)
+douglascraigschmidt
+rounaksalim95
+vikas-s-pydah
+erichrubio
+jstahl
