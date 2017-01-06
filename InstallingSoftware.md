@@ -1,6 +1,6 @@
 All the assignments and example source code provided at  
 
-[https://github.com/douglascraigschmidt/CS282](https://github.com/douglascraigschmidt/CS282)  
+[https://github.com/douglascraigschmidt/CS892](https://github.com/douglascraigschmidt/CS892)  
 
 is designed for use with Java 8 and Android Studio. 
 
