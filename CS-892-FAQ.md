@@ -102,7 +102,7 @@ can browse all the Android source code online <A HREF="https://android.googlesou
      <P>If you go to
 
 <A HREF="https://www.coursera.org/learn/java-for-android">https://www.coursera.org/learn/java-for-android</A>,
-<A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A>,
+<A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A>, or
 <A HREF="https://www.coursera.org/learn/androidapps-2">https://www.coursera.org/learn/androidapps-2</A>
 
 individually you can enroll in them without being asked to pay and simply "audit" the courses.  In
