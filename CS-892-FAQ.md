@@ -101,15 +101,13 @@ can browse all the Android source code online <A HREF="https://android.googlesou
 
      <P>If you go to
 
-<A HREF="https://www.coursera.org/learn/java-for-android">https://www.coursera.org/learn/java-for-android</A><BR>
-<A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A><BR>
-<A HREF="https://www.coursera.org/learn/androidapps-2">https://www.coursera.org/learn/androidapps-2</A><P>
+<A HREF="https://www.coursera.org/learn/java-for-android">https://www.coursera.org/learn/java-for-android</A>,
+<A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A>,
+<A HREF="https://www.coursera.org/learn/androidapps-2">https://www.coursera.org/learn/androidapps-2</A>
 
 individually you can enroll in them without being asked to pay and simply "audit" the courses.  In
 contrast, if you go to 
-
-<A HREF="https://www.coursera.org/specializations/android-app-development">https://www.coursera.org/specializations/android-app-development</A><P>
-
+<A HREF="https://www.coursera.org/specializations/android-app-development">https://www.coursera.org/specializations/android-app-development</A>
 it will ask you to pay and receive a verified certificate for the courses.</P></LI>
 
 </ol> 
