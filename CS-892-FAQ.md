@@ -96,4 +96,20 @@
 
 We've created a GitHub repository for the CS 282 assignments and examples, which you can access <A HREF="https://github.com/douglascraigschmidt/CS282">here</a>. You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code <A HREF="http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java">here</a> and you
 can browse all the Android source code online <A HREF="https://android.googlesource.com">here</a>.
+
+<li> <b>How can we enroll for free sessions of the Android App Development MOOC Specialization?</b>
+
+If you go to
+
+<A HREF="https://www.coursera.org/learn/java-for-android">https://www.coursera.org/learn/java-for-android</A><BR>
+<A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A><BR>
+<A HREF="https://www.coursera.org/learn/androidapps-2">https://www.coursera.org/learn/androidapps-2</A><P>
+
+individually you can enroll in them without being asked to pay and simply "audit" the courses.  In
+contrast, if you go to 
+
+<A HREF="https://www.coursera.org/specializations/android-app-development">https://www.coursera.org/specializations/android-app-development</A><P>
+
+it will ask you to pay and receive a verified certificate for the courses.
+
 </ol> 
