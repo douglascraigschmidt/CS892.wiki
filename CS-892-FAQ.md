@@ -99,7 +99,7 @@ can browse all the Android source code online <A HREF="https://android.googlesou
 
 <li> <b>How can we enroll for free sessions of the Android App Development MOOC Specialization?</b>
 
-     If you go to<P>
+     <P>If you go to
 
 <A HREF="https://www.coursera.org/learn/java-for-android">https://www.coursera.org/learn/java-for-android</A><BR>
 <A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A><BR>
@@ -110,6 +110,6 @@ contrast, if you go to
 
 <A HREF="https://www.coursera.org/specializations/android-app-development">https://www.coursera.org/specializations/android-app-development</A><P>
 
-it will ask you to pay and receive a verified certificate for the courses.
+it will ask you to pay and receive a verified certificate for the courses.</P></LI>
 
 </ol> 
