@@ -1,23 +1,21 @@
-**Office hours are held in FGH 226.**
+**Office hours are held in FGH 226 unless otherwise noted below.**
 
 # Monday
 
-* 11am to 1pm: Doug
+* 8am to 8:45am: Doug (ESB room 48)
+* 3pm to 5pm: Joseph Stahl
 
 # Tuesday
 
-* 1:00 to 3:00: Doug
-* 4pm to 6pm: Rounak
-
 # Wednesday
 
-* noon to 2pm: Vikas
-* 4pm to 6pm: Rounak
+* 8am to 8:45am: Doug (ESB room 48)
+* 1pm to 3pm: Eric Rubio
+* 3pm to 5pm: Joseph Stahl
 
 # Thursday
 
-* 4pm to 6pm: Rounak
+* 2:30 to 4:30: Eric Rubio
 
 # Friday
 
-* noon to 2pm: Vikas
