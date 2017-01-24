@@ -7,8 +7,7 @@
 * 3pm to 5pm: Joseph Stahl
 
 # Tuesday
-* 10 am to 11 am: Vikas Pydah
-* 4 pm to 5 pm: Vikas Pydah
+* 4 pm to 6 pm: Vikas Pydah
 
 # Wednesday
 
