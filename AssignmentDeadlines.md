@@ -6,4 +6,9 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1b](https://github.com/douglascraigschmidt/CS892/tree/master/assignments/assignment1b)
 * Initial submission: Thursday, January 26th at 11:59pm central time
+* Revised submission: with assignment 1c submission
+
+[Assignment 1c](https://github.com/douglascraigschmidt/CS892/tree/master/assignments/assignment1c)
+* Initial submission: Friday, February 3rd at 11:59pm central time
 * Revised submission: TBA
+
