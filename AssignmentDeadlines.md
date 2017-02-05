@@ -10,5 +10,9 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1c](https://github.com/douglascraigschmidt/CS892/tree/master/assignments/assignment1c)
 * Initial submission: Friday, February 3rd at 11:59pm central time
-* Revised submission: The final submission (including your revisions for assignments 1a and 1b) are due Wednesday, February 8th at 11:59pm central time
+* Revised submission: The final submission (including your revisions for assignments 1a and 1b) are due Thursday, February 9th at 11:59pm central time
+
+[Assignment 2a](https://github.com/douglascraigschmidt/CS892/tree/master/assignments/assignment2a)
+* Initial submission: Thursday, February 16th at 11:59pm central time
+* Revised submission: TBD
 
