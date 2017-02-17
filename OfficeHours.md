@@ -3,7 +3,7 @@
 # Monday
 
 * 8am to 8:45am: Doug (ESB room 48)
-* noon to 1pm: Rounak Salim
+* 12:30pm to 1:30pm: Rounak Salim
 * 3pm to 5pm: Joseph Stahl
 
 # Tuesday
@@ -12,7 +12,7 @@
 # Wednesday
 
 * 8am to 8:45am: Doug (ESB room 48)
-* noon to 1pm: Rounak Salim
+* 12:30pm to 1:30pm: Rounak Salim
 * 1pm to 3pm: Eric Rubio
 * 3pm to 5pm: Joseph Stahl
 
