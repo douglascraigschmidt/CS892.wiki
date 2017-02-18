@@ -3,7 +3,7 @@
 # Monday
 
 * 8am to 8:45am: Doug (ESB room 48)
-* 12:30pm to 1:30pm: Rounak Salim
+* noon to 1pm: Rounak Salim
 * 3pm to 5pm: Joseph Stahl
 
 # Tuesday
@@ -21,7 +21,6 @@
 * 5pm to 6pm: Rounak Salim
 
 # Friday
-* noon to 1pm: Rounak Salim
+* 12:30pm to 1:30pm: Rounak Salim
 * 1 pm to 3 pm: Vikas Pydah
-
 
