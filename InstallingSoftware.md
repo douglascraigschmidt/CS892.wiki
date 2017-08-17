@@ -2,9 +2,9 @@ All the assignments and example source code provided at
 
 [https://github.com/douglascraigschmidt/CS892](https://github.com/douglascraigschmidt/CS892)  
 
-is designed for use with Java 8 and Android Studio. 
+are designed for use with Java 8 and Android Studio. 
 
-Android Studio may be downloaded from [here](https://developer.android.com/studio/index.html).  You'll need to install the Android 7.0 Nougat version (API level 24) and the Java 8 SDK (which can be downloaded from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)).  You can browse all the Java 8 source code <A HREF="http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java">here</a> and you
+Android Studio may be downloaded from [here](https://developer.android.com/studio/index.html).  You'll need to install the Android 7.1 Nougat version (API level 25) and the Java 8 SDK (which can be downloaded from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)).  You can browse all the Java 8 source code <A HREF="http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java">here</a> and you
 can browse all the Android source code online <A HREF="https://android.googlesource.com">here</a>.
 
 You will be required to make a Gitlab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account, ensure that you are logged in, and you will find a screen that looks like this:
@@ -27,10 +27,3 @@ Don't forget to scroll down and save your changes if you made any:
 
 ![Save changes!](http://i.imgur.com/c9CTHx2.png)
 
-You will need to give the TAs access to your repository.  Do that by adding 'Master' permissions:
-
-douglascraigschmidt<br>
-rounaksalim95<br>
-vikas-s-pydah<br>
-erichrubio<br>
-jstahl
