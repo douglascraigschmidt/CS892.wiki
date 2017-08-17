@@ -1,113 +1,69 @@
-<OL>
-<LI> <B> What are the course objectives?</b>
+1. **What are the course objectives?**
 
-      <P>Upon completing this course, students should be able to:
-        <ul>
-          <li><p>Recognize the inherent and accidental
-           complexities involved with developing concurrent software that
-            communicates securely between processes and
-            threads.</p></li>
-          <li><p>Understand how pattern-oriented software
-            architecture and framework techniques can and cannot help to
-            alleviate these complexities.</p></li>
-          <li><p>Be fluent in the use of Java 8 object-oriented and functional programming mechanisms, particularly as they pertain to concurrent programs.</p></li>
-          <li><p>Apply patterns and
-            frameworks to develop reusable and resilient concurrent
-            applications and services using the Java object-oriented
-            programming language and Android middleware.</p></li>
-          <li><p>Know
-            where to find additional sources of information on how to
-            program mobile applications and services on Android handheld
-            systems.</p></li>
-        </ul></P>
-    </li>
+    Upon completing this course, students should be able to:
 
-    <li><b>What are your assumptions about--and expectations
-        for--students taking CS 282?</b>
+    *   Recognize the inherent and accidental complexities involved with developing concurrent and parallel software in Java running on the Android platform.
 
-      <p> This
-        material is intended for self-motivated students who
-        <ul>
-        <li> Know Java, Android Studio, and Git (or can learn them quickly on
-        their own) 
-        <li> Want to understand both the concepts and
-        practice of developing mobile software applications and services
-        <li> Are curious about how the Java and Android software stacks are designed and implemented
-        <li> Are willing/able to carefully read/follow the instructions in the course assignments and 
-        announcements. 
-        </ul><p>
-           </li>
+    *   Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate these complexities.
 
-  <li> <b>Can students take this course if they have little/no prior
-      experience programming Java in Eclipse?</b>
+    *   Be fluent in the use of Java 8 object-oriented and functional programming mechanisms, particularly as they pertain to concurrent and parallel programs.
 
-      <p>Our course assumes that students are comfortable programming
-        in Java and Android. If you don't have any Java or Android programming experience you
-        should watch the "Background Material" available at the course website. 
-      </p>
-    </li>
+    *   Apply patterns and frameworks to develop reusable and resilient concurrent and parallel applications and services using the Java programming language and Android middleware.
 
-<li> <b>What happens if we don't submit our code for instructor review by the deadline?</b>
+    *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
 
-      <p>Not having your code available for instructor review adds extra work for the course staff. Therefore, if you don't submit your code by the deadline you will receive 0 for the assignment.
-      </p>
-    </li>
+2. **What are your assumptions about--and expectations for--students taking CS 892?**
 
-<li> <b>How does the graduate material differ from the undergraduate material?</b>
+    This material is intended for self-motivated students who
 
-      <p>Students taking this course for graduate credit have additional work on each assignment, quiz, and final exam.  This additional work will be clearly indicated.
-      </p>
-    </li>
+    *   Know Java, Android Studio, and Git (or can learn them quickly on their own)
+    *   Want to understand both the concepts and practice of developing mobile software applications and services
+    *   Are curious about how the Java and Android software stacks are designed and implemented
+    *   Are willing/able to carefully read/follow the instructions in the course assignments and announcements.
 
-<li> <b>Who is eligible to enroll in this class and access the material?</b>
+3. **Can students take this course if they have little/no prior experience programming Java in Android Studio?**
 
-      <p>Anyone is welcome to view the <A HREF="https://github.com/douglascraigschmidt/CS282/tree/master/assignments">programming assignments</a>.  However, only Vanderbilt students can enroll in this class and access the other material at the course website.  Much of this material is available in my <A HREF="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons">LiveLessons</a> tutorial videos.
-      </p>
-    </li>
+    This course assumes that students are comfortable programming in Java and Android. If you don't have any Java or Android programming experience you should watch the material available at the Android App Development Coursera specialization website.
 
-<li> <b>When will the screencasts of the class lectures be available?</b>
+4. **What happens if we don't submit our code for instructor review by the deadline?*
 
-      <p>The screencasts will typically be posted by the morning after the class lecture is given.  There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day.  In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
-      </p>
-    </li>
+    Not having your code available for instructor review adds extra work for the course staff. Therefore, if you don't submit your code by the deadline you will receive 0 for the assignment.
 
-<li> <b>What information (if any) is needed at the top of the programming assignment submissions?</b>
+5. **How does the graduate material differ from the undergraduate material?**
 
-      <p> It is not necessary to include comments at the top of your source code files with your name, email, honor code statement, assignment name, date, etc. since
-<ul>
-<li>We're using GitLab, so the course staff know whose code we're reviewing
-<li>We want to enable "anonymous" peer reviewing, so don't put information indicating authorship in your programs
-<LI>The Vanderbilt <A HREF="http://www.vanderbilt.edu/student_handbook/the-honor-system/">Honor Code</A> applies to everything we do in CS 282, as per discussions in the first class.
-</ul>  </p>
-    </li><p>
-<li> <b>How should student GitLab accounts be created and structured?</b>
+    Students taking this course for graduate credit have additional work on each assignment, quiz, and final exam. This additional work will be clearly indicated.
 
-      <p>Each student should create a single GitLab account and submit the ID to the Google Survey sent via email.  The GitLab repository should be structured like the assignment folder <A HREF="https://github.com/douglascraigschmidt/CS282/tree/master/assignments/">here</a>, i.e., there should be a separate directory for each assignment.  Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
-      </p>
-    </li>
+6. **Who is eligible to enroll in this class and access the material?**
 
-<li> <b>What is the process for initial submissions and resubmissions of programming assignments?</b>
+    Anyone is welcome to view the [programming assignments](https://github.com/douglascraigschmidt/CS892/tree/master/assignments) and [lecture material](http://www.dre.vanderbilt.edu/~schmidt/cs892#lectures). However, only Vanderbilt students can enroll in this class and access the other material at the course website. Much of this material is available in my [LiveLessons](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons) tutorial videos.
 
-      <p>Please see the instructions <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/assignments.html">here</a>.
-      </p>
-    </li>
+7. **When will the screencasts of the class lectures be available?**
+    The screencasts will typically be posted by the morning after the class lecture is given. There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day. In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
 
-<li> <b>Where is the source code described in this course?</b>
+8. **What information (if any) is needed at the top of the programming assignment submissions?**
 
-     <P>We've created a GitHub repository for the CS 282 assignments and examples, which you can access <A HREF="https://github.com/douglascraigschmidt/CS282">here</a>. You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code <A HREF="http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java">here</a> and you
-can browse all the Android source code online <A HREF="https://android.googlesource.com">here</a>.</P></LI>
+    It is not necessary to include comments at the top of your source code files with your name, email, honor code statement, assignment name, date, etc. since
 
-<li> <b>How can we enroll for free sessions of the Android App Development MOOC Specialization?</b>
+    *   We're using GitLab, so the course staff know whose code we're reviewing
+    *   The Vanderbilt [Honor Code](http://www.vanderbilt.edu/student_handbook/the-honor-system) applies to everything we do in CS 892, as per discussions in the first class.
 
-     <P>If you go to
+9. **How should student GitLab accounts be created and structured?**
 
-<A HREF="https://www.coursera.org/learn/java-for-android">https://www.coursera.org/learn/java-for-android</A>,
-<A HREF="https://www.coursera.org/learn/androidapps">https://www.coursera.org/learn/androidapps</A>, or
-<A HREF="https://www.coursera.org/learn/androidapps-2">https://www.coursera.org/learn/androidapps-2</A>
+    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be structured like the assignment folder [here](https://github.com/douglascraigschmidt/CS892/tree/master/assignments), i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
 
-individually you can enroll in them without being asked to pay and simply "audit" the courses.  In
-contrast, if you go to 
-<A HREF="https://www.coursera.org/specializations/android-app-development">https://www.coursera.org/specializations/android-app-development</A>
-it will ask you to pay and receive a verified certificate for the courses.</P></LI>
+10. **What is the process for initial submissions and resubmissions of programming assignments?**
 
-</ol> 
+    Please see the instructions [here](http://www.dre.vanderbilt.edu/~schmidt/cs892/assignments.html).
+
+11. **Where is the source code described in this course?**
+
+    We've created a GitHub repository for the CS 892 assignments and examples, which you can access [here](https://github.com/douglascraigschmidt/CS892). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code [here](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java) and you can browse all the Android source code online [here](https://android.googlesource.com).
+
+12. **How can we enroll for free sessions of the Android App Development MOOC Specialization?**
+
+    If you go to the individual MOOCs at
+    *   https://www.coursera.org/learn/java-for-android, 
+    *   https://www.coursera.org/learn/androidapps, or 
+    *   https://www.coursera.org/learn/androidapps-2 
+   
+    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
